@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BATIPRIN3D - Offre de lancement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <section class="form-offre">
+    <h2>Profitez de notre offre de lancement</h2>
+    <p class="subtitle">
+      Remplissez ce formulaire pour recevoir votre étude personnalisée et un devis gratuit.
+    </p>
+
+    <form action="#" method="post" class="offre-form">
+      
+      <label for="nom">Nom / Prénom</label>
+      <input type="text" id="nom" name="nom" placeholder="Ex : Jean Dupont" required>
+
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" name="email" placeholder="Ex : jean.dupont@gmail.com" required>
+
+      <label for="tel">Téléphone</label>
+      <input type="tel" id="tel" name="tel" placeholder="Ex : 06 12 34 56 78" required>
+
+      <label for="ville">Ville / Région</label>
+      <input type="text" id="ville" name="ville" placeholder="Ex : Nantes" required>
+
+      <label for="surface">Surface souhaitée (m²)</label>
+      <input type="number" id="surface" name="surface" placeholder="Ex : 120" required>
+
+      <label for="budget">Budget estimé (€)</label>
+      <select id="budget" name="budget" required>
+        <option value="">-- Choisissez --</option>
+        <option value="moins150k">Moins de 150 000 €</option>
+        <option value="150-250k">150 000 € - 250 000 €</option>
+        <option value="250-400k">250 000 € - 400 000 €</option>
+        <option value="plus400k">Plus de 400 000 €</option>
+      </select>
+
+      <label for="type">Type de projet</label>
+      <select id="type" name="type" required>
+        <option value="">-- Choisissez --</option>
+        <option value="maison">Maison individuelle</option>
+        <option value="extension">Extension</option>
+        <option value="batiment">Bâtiment professionnel</option>
+      </select>
+
+      <label for="message">Informations complémentaires</label>
+      <textarea id="message" name="message" placeholder="Décrivez votre projet (nombre de pièces, étage, style...)" rows="5"></textarea>
+
+      <button type="submit">Demander mon devis gratuit</button>
+    </form>
+  </section>
+
+</body>
+</html>
